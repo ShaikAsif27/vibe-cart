@@ -1,0 +1,14 @@
+# GitHub push instructions (run from repo root)
+
+git init
+git add .
+git commit -m "Initial commit: Vibe Commerce mock cart (frontend + backend)"
+# create a GitHub repo manually (or using gh CLI) and then:
+git remote add origin https://github.com/<your-username>/vibe-cart.git
+git branch -M main
+git push -u origin main
+
+# Recommended subsequent commits:
+git add .
+git commit -m "Add X feature / fix Y"
+git push
